@@ -8,6 +8,8 @@
 :---: | :---:
 [Jaina Valiente](Jaina%20Valiente)| [Malfurion Tempestira](Malfurion%20Tempestira)
 
-- Atrevida | -Fuerte
+- Atrevidos
 
--Temeraria | -Sávio
+- Fuertes
+
+- Temerarios
