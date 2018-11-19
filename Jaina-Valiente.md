@@ -5,4 +5,4 @@
 
 | Explosión de fuego |
 |:--------------: |
-|                 |
+| ![](http://hearthstone.buffed.de/res/hearthstone/cards/live/esES/320/807.png) |
