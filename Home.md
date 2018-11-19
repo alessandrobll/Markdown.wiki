@@ -1,4 +1,4 @@
-![](https://eu.battle.net/forums/static/images/game-logos/game-logo-hearthstone.png)
+![](https://gempic.co.kr/skin/board/league_lol/img/hs_logo.png)
 
 ### Un juego de cartas coleccionables en línea creado por la empresa _Blizzard Entertainment_ !
 
